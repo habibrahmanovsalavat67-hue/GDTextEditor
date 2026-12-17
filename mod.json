@@ -1,0 +1,11 @@
+{
+    "geode": "v6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "salavat.gd-text-editor",
+    "name": "GD Text Editor",
+    "version": "v1.0.0",
+    "developer": "Salavat",
+    "description": "Custom text editor for Geometry Dash"
+}
