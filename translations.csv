@@ -1,0 +1,650 @@
+﻿English,Russian,Category,Status
+Play,Играть,Main menu,Draft — context-dependent; verify in game
+Editor,Редактор,Main menu,Draft — verify in game
+Search,Поиск,Main menu,Draft — verify in game
+Garage,Гараж,Main menu,Draft — verify in game
+Shop,Магазин,Main menu,Draft — verify in game
+Settings,Настройки,Main menu,Draft — verify in game
+Achievements,Достижения,Main menu,Draft — verify in game
+Stats,Статистика,Main menu,Draft — verify in game
+Daily,Ежедневный,Main menu,Draft — verify in game
+Weekly,Еженедельный,Main menu,Draft — verify in game
+Quests,Квесты,Main menu,Draft — verify in game
+More Games,Другие игры,Main menu,Draft — verify in game
+News,Новости,Main menu,Draft — verify in game
+Community,Сообщество,Main menu,Draft — verify in game
+Leaderboards,Таблицы лидеров,Main menu,Draft — verify in game
+Daily Chests,Ежедневные сундуки,Main menu,Draft — verify in game
+Weekly Chests,Еженедельные сундуки,Main menu,Draft — verify in game
+Map Packs,Наборы карт,Main menu,Draft — verify in game
+Saved,Сохранённое,Main menu,Draft — verify in game
+Featured,Избранное,Main menu,Draft — verify in game
+Online Levels,Онлайн-уровни,Online levels and search,Draft — verify in game
+Recent,Недавние,Online levels and search,Draft — verify in game
+Most Downloaded,Самые скачиваемые,Online levels and search,Draft — verify in game
+Most Liked,Самые понравившиеся,Online levels and search,Draft — verify in game
+Trending,Популярные,Online levels and search,Draft — verify in game
+Awarded,Отмеченные наградой,Online levels and search,Draft — verify in game
+Magic,Магические,Online levels and search,Draft — verify in game
+Filters,Фильтры,Online levels and search,Draft — verify in game
+By User,По автору,Online levels and search,Draft — verify in game
+My Levels,Мои уровни,Online levels and search,Draft — verify in game
+Saved Levels,Сохранённые уровни,Online levels and search,Draft — verify in game
+Search Levels,Поиск уровней,Online levels and search,Draft — verify in game
+Search by Name,Поиск по названию,Online levels and search,Draft — verify in game
+Search by ID,Поиск по ID,Online levels and search,Draft — verify in game
+Search by Creator,Поиск по создателю,Online levels and search,Draft — verify in game
+Difficulty,Сложность,Online levels and search,Draft — verify in game
+Starred,Избранные,Online levels and search,Draft — verify in game
+Completed,Пройденные,Online levels and search,Draft — context-dependent; verify in game
+Not Completed,Не пройденные,Online levels and search,Draft — verify in game
+Most Recent,Самые новые,Online levels and search,Draft — verify in game
+Oldest,Самые старые,Online levels and search,Draft — verify in game
+Apply Filters,Применить фильтры,Online levels and search,Draft — verify in game
+Clear Filters,Очистить фильтры,Online levels and search,Draft — verify in game
+No Results Found,Ничего не найдено,Online levels and search,Draft — verify in game
+Account,Аккаунт,Settings,Draft — verify in game
+Graphics,Графика,Settings,Draft — verify in game
+Sound,Звук,Settings,Draft — verify in game
+Music,Музыка,Settings,Draft — verify in game
+Controls,Управление,Settings,Draft — verify in game
+Auto-Retry,Автоповтор,Settings,Draft — verify in game
+Show Percentage,Показывать проценты,Settings,Draft — verify in game
+Show Progress Bar,Показывать полосу прогресса,Settings,Draft — verify in game
+Enable Shake,Включить тряску,Settings,Draft — verify in game
+Practice Music,Музыка в тренировке,Settings,Draft — verify in game
+Smooth Fix,Сглаживание,Settings,Draft — verify in game
+Language,Язык,Settings,Draft — verify in game
+Resolution,Разрешение,Settings,Draft — verify in game
+Brightness,Яркость,Settings,Draft — verify in game
+Show FPS,Показывать FPS,Settings,Draft — verify in game
+Hide UI,Скрыть интерфейс,Settings,Draft — verify in game
+Show UI,Показать интерфейс,Settings,Draft — verify in game
+Show Hitboxes,Показывать хитбоксы,Settings,Draft — verify in game
+Show Trajectory,Показывать траекторию,Settings,Draft — verify in game
+Enable Particles,Включить частицы,Settings,Draft — verify in game
+Low Detail Mode,Режим низкой детализации,Settings,Draft — verify in game
+High Detail,Высокая детализация,Settings,Draft — verify in game
+Font,Шрифт,Settings,Draft — verify in game
+Theme,Тема,Settings,Draft — verify in game
+Default,По умолчанию,Settings,Draft — verify in game
+Enable,Включить,Settings,Draft — verify in game
+Disable,Отключить,Settings,Draft — verify in game
+On,Вкл.,Settings,Draft — verify in game
+Off,Выкл.,Settings,Draft — verify in game
+Enabled,Включено,Settings,Draft — verify in game
+Disabled,Отключено,Settings,Draft — verify in game
+Show,Показать,Settings,Draft — verify in game
+Hide,Скрыть,Settings,Draft — verify in game
+Reset,Сбросить,Settings,Draft — verify in game
+Reset Settings,Сбросить настройки,Settings,Draft — verify in game
+Apply,Применить,Settings,Draft — verify in game
+Restore Defaults,Восстановить настройки по умолчанию,Settings,Draft — verify in game
+Confirm Changes,Подтвердить изменения,Settings,Draft — verify in game
+Cancel Changes,Отменить изменения,Settings,Draft — verify in game
+Build,Построить,Editor,Draft — verify in game
+Edit,Изменить,Editor,Draft — verify in game
+Delete,Удалить,Editor,Draft — verify in game
+Copy,Копировать,Editor,Draft — verify in game
+Paste,Вставить,Editor,Draft — verify in game
+Undo,Отменить,Editor,Draft — verify in game
+Redo,Повторить,Editor,Draft — verify in game
+Save,Сохранить,Editor,Draft — verify in game
+Load,Загрузить,Editor,Draft — verify in game
+Playtest,Тестировать,Editor,Draft — verify in game
+Select All,Выбрать всё,Editor,Draft — verify in game
+Rotate,Повернуть,Editor,Draft — verify in game
+Flip,Отразить,Editor,Draft — verify in game
+Move,Переместить,Editor,Draft — verify in game
+Objects,Объекты,Editor,Draft — verify in game
+Groups,Группы,Editor,Draft — verify in game
+Colors,Цвета,Editor,Draft — verify in game
+Triggers,Триггеры,Editor,Draft — verify in game
+Edit Group,Изменить группу,Editor,Draft — verify in game
+Edit Object,Изменить объект,Editor,Draft — verify in game
+Z Order,Порядок слоёв,Editor,Draft — verify in game
+Preview,Предпросмотр,Editor,Draft — verify in game
+Free Move,Свободное перемещение,Editor,Draft — verify in game
+Snap,Привязка,Editor,Draft — verify in game
+Grid,Сетка,Editor,Draft — verify in game
+Edit Special,Изменить специальные параметры,Editor,Draft — verify in game
+Edit Song,Изменить музыку,Editor,Draft — verify in game
+Edit Level,Изменить уровень,Editor,Draft — verify in game
+Select Object,Выбрать объект,Editor,Draft — verify in game
+Deselect,Снять выделение,Editor,Draft — verify in game
+Multi Select,Множественный выбор,Editor,Draft — verify in game
+Copy Settings,Копировать настройки,Editor,Draft — verify in game
+Paste Settings,Вставить настройки,Editor,Draft — verify in game
+Delete Selected,Удалить выбранное,Editor,Draft — verify in game
+Lock Object,Заблокировать объект,Editor,Draft — verify in game
+Unlock Object,Разблокировать объект,Editor,Draft — verify in game
+Hide Object,Скрыть объект,Editor,Draft — verify in game
+Show Object,Показать объект,Editor,Draft — verify in game
+Color Trigger,Триггер цвета,Editor,Draft — verify in game
+Pulse Trigger,Триггер пульсации,Editor,Draft — verify in game
+Toggle Trigger,Триггер переключения,Editor,Draft — verify in game
+Follow Trigger,Триггер следования,Editor,Draft — verify in game
+Shake Trigger,Триггер тряски,Editor,Draft — verify in game
+Touch Trigger,Триггер касания,Editor,Draft — verify in game
+Count Trigger,Триггер подсчёта,Editor,Draft — verify in game
+Collision Trigger,Триггер столкновения,Editor,Draft — verify in game
+Pickup Trigger,Триггер подбора,Editor,Draft — verify in game
+Move Trigger,Триггер движения,Editor,Draft — verify in game
+Rotate Trigger,Триггер вращения,Editor,Draft — verify in game
+Alpha Trigger,Триггер прозрачности,Editor,Draft — verify in game
+Spawn Trigger,Триггер активации,Editor,Draft — verify in game
+Instant Count,Мгновенный подсчёт,Editor,Draft — verify in game
+Spawn,Активация,Editor,Draft — verify in game
+Target,Цель,Editor,Draft — verify in game
+Duration,Длительность,Editor,Draft — verify in game
+Delay,Задержка,Editor,Draft — verify in game
+Strength,Сила,Editor,Draft — verify in game
+Grid Size,Размер сетки,Editor,Draft — verify in game
+Grid Snap,Привязка к сетке,Editor,Draft — verify in game
+Show Grid,Показать сетку,Editor,Draft — verify in game
+Hide Grid,Скрыть сетку,Editor,Draft — verify in game
+Show Ground,Показать землю,Editor,Draft — verify in game
+Hide Ground,Скрыть землю,Editor,Draft — verify in game
+Show Preview,Показать предпросмотр,Editor,Draft — verify in game
+Zoom In,Приблизить,Editor,Draft — verify in game
+Zoom Out,Отдалить,Editor,Draft — verify in game
+Reset Zoom,Сбросить масштаб,Editor,Draft — verify in game
+Play From Here,Играть отсюда,Editor,Draft — verify in game
+Test Mode,Режим тестирования,Editor,Draft — verify in game
+Build Mode,Режим строительства,Editor,Draft — verify in game
+Edit Mode,Режим редактирования,Editor,Draft — verify in game
+Cube,Куб,Gameplay,Draft — verify in game
+Ship,Корабль,Gameplay,Draft — verify in game
+Ball,Шар,Gameplay,Draft — verify in game
+UFO,НЛО,Gameplay,Draft — verify in game
+Wave,Волна,Gameplay,Draft — verify in game
+Robot,Робот,Gameplay,Draft — verify in game
+Spider,Паук,Gameplay,Draft — verify in game
+Swing,Свингкоптер,Gameplay,Draft — verify in game
+Dual,Дуальный режим,Gameplay,Draft — verify in game
+Mini,Мини,Gameplay,Draft — verify in game
+Normal,Обычный,Gameplay,Draft — verify in game
+Mirror,Зеркало,Gameplay,Draft — verify in game
+Speed,Скорость,Gameplay,Draft — verify in game
+Gravity,Гравитация,Gameplay,Draft — verify in game
+Portal,Портал,Gameplay,Draft — verify in game
+Easy,Лёгкий,Gameplay,Draft — verify in game
+Hard,Сложный,Gameplay,Draft — verify in game
+Harder,Сложнее,Gameplay,Draft — verify in game
+Insane,Безумный,Gameplay,Draft — verify in game
+Easy Demon,Лёгкий демон,Gameplay,Draft — verify in game
+Medium Demon,Средний демон,Gameplay,Draft — verify in game
+Hard Demon,Сложный демон,Gameplay,Draft — verify in game
+Insane Demon,Безумный демон,Gameplay,Draft — verify in game
+Extreme Demon,Экстремальный демон,Gameplay,Draft — verify in game
+Auto,Автоматический,Gameplay,Draft — verify in game
+Rated,Оценённый,Gameplay,Draft — verify in game
+Unrated,Неоценённый,Gameplay,Draft — verify in game
+Spike,Шип,Gameplay,Draft — verify in game
+Sawblade,Пила,Gameplay,Draft — verify in game
+Block,Блок,Gameplay,Draft — context-dependent; verify in game
+Platform,Платформа,Gameplay,Draft — verify in game
+Slope,Наклон,Gameplay,Draft — verify in game
+Half Block,Полублок,Gameplay,Draft — verify in game
+Spike Ball,Шипастый шар,Gameplay,Draft — verify in game
+Moving Object,Движущийся объект,Gameplay,Draft — verify in game
+Decoration,Украшение,Gameplay,Draft — verify in game
+Background Object,Объект фона,Gameplay,Draft — verify in game
+Solid,Твёрдый,Gameplay,Draft — verify in game
+Passable,Проходимый,Gameplay,Draft — verify in game
+Invisible,Невидимый,Gameplay,Draft — verify in game
+Breakable,Разрушаемый,Gameplay,Draft — verify in game
+Animated Object,Анимированный объект,Gameplay,Draft — verify in game
+Level Name,Название уровня,Level information,Draft — verify in game
+Creator,Создатель,Level information,Draft — verify in game
+Description,Описание,Level information,Draft — verify in game
+Downloads,Скачивания,Level information,Draft — verify in game
+Likes,Лайки,Level information,Draft — verify in game
+Dislikes,Дизлайки,Level information,Draft — verify in game
+Length,Длительность,Level information,Draft — verify in game
+Song,Музыка,Level information,Draft — verify in game
+Copyable,Можно копировать,Level information,Draft — verify in game
+Password,Пароль,Level information,Draft — verify in game
+Update,Обновить,Level information,Draft — verify in game
+Report,Пожаловаться,Level information,Draft — verify in game
+Comments,Комментарии,Level information,Draft — verify in game
+Rate,Оценить,Level information,Draft — verify in game
+Upload,Загрузить,Level information,Draft — verify in game
+Level Info,Информация об уровне,Level information,Draft — verify in game
+Level Leaderboard,Таблица лидеров уровня,Level information,Draft — verify in game
+View Profile,Посмотреть профиль,Level information,Draft — verify in game
+View Creator,Посмотреть создателя,Level information,Draft — verify in game
+Copy ID,Копировать ID,Level information,Draft — verify in game
+Copy Link,Копировать ссылку,Level information,Draft — verify in game
+Open Link,Открыть ссылку,Level information,Draft — verify in game
+Level Statistics,Статистика уровня,Level information,Draft — verify in game
+Downloaded By,Скачали,Level information,Draft — verify in game
+Liked By,Понравилось,Level information,Draft — verify in game
+Created By,Создано,Level information,Draft — verify in game
+Uploaded By,Опубликовано,Level information,Draft — verify in game
+Last Updated,Последнее обновление,Level information,Draft — verify in game
+New Best!,Новый рекорд!,Gameplay results and practice,Draft — verify in game
+Practice Mode,Режим тренировки,Gameplay results and practice,Draft — verify in game
+Normal Mode,Обычный режим,Gameplay results and practice,Draft — verify in game
+Level Complete!,Уровень пройден!,Gameplay results and practice,Draft — verify in game
+Level Failed!,Уровень провален!,Gameplay results and practice,Draft — verify in game
+You Died!,Вы погибли!,Gameplay results and practice,Draft — verify in game
+Attempts,Попытки,Gameplay results and practice,Draft — verify in game
+Jumps,Прыжки,Gameplay results and practice,Draft — verify in game
+Time,Время,Gameplay results and practice,Draft — verify in game
+Progress,Прогресс,Gameplay results and practice,Draft — verify in game
+Best,Лучший результат,Gameplay results and practice,Draft — verify in game
+Continue,Продолжить,Gameplay results and practice,Draft — verify in game
+Restart,Начать заново,Gameplay results and practice,Draft — verify in game
+Exit,Выйти,Gameplay results and practice,Draft — verify in game
+Personal Best,Личный рекорд,Gameplay results and practice,Draft — verify in game
+Best Run,Лучший проход,Gameplay results and practice,Draft — verify in game
+Total Attempts,Всего попыток,Gameplay results and practice,Draft — verify in game
+Total Jumps,Всего прыжков,Gameplay results and practice,Draft — verify in game
+Time Played,Время игры,Gameplay results and practice,Draft — verify in game
+Level Progress,Прогресс уровня,Gameplay results and practice,Draft — verify in game
+Completion,Прохождение,Gameplay results and practice,Draft — verify in game
+Retry,Повторить,Gameplay results and practice,Draft — context-dependent; verify in game
+Exit Level,Выйти из уровня,Gameplay results and practice,Draft — verify in game
+Watch Replay,Смотреть повтор,Gameplay results and practice,Draft — verify in game
+Save Replay,Сохранить повтор,Gameplay results and practice,Draft — verify in game
+Checkpoint,Контрольная точка,Gameplay results and practice,Draft — verify in game
+Place Checkpoint,Поставить контрольную точку,Gameplay results and practice,Draft — verify in game
+Remove Checkpoint,Удалить контрольную точку,Gameplay results and practice,Draft — verify in game
+Start Position,Начальная позиция,Gameplay results and practice,Draft — verify in game
+Last Checkpoint,Последняя контрольная точка,Gameplay results and practice,Draft — verify in game
+Resume,Продолжить,Gameplay results and practice,Draft — verify in game
+Restart Level,Перезапустить уровень,Gameplay results and practice,Draft — verify in game
+Exit Practice,Выйти из тренировки,Gameplay results and practice,Draft — verify in game
+Practice Complete,Тренировка завершена,Gameplay results and practice,Draft — verify in game
+Auto Checkpoints,Автоматические контрольные точки,Gameplay results and practice,Draft — verify in game
+Remove All Checkpoints,Удалить все контрольные точки,Gameplay results and practice,Draft — verify in game
+Practice Start,Начало тренировки,Gameplay results and practice,Draft — verify in game
+Practice Progress,Прогресс тренировки,Gameplay results and practice,Draft — verify in game
+Normal Progress,Прогресс обычного режима,Gameplay results and practice,Draft — verify in game
+Sound Effects,Звуковые эффекты,Music and audio,Draft — verify in game
+Volume,Громкость,Music and audio,Draft — verify in game
+Song Library,Библиотека музыки,Music and audio,Draft — verify in game
+Custom Song,Пользовательская музыка,Music and audio,Draft — verify in game
+Download Song,Скачать музыку,Music and audio,Draft — verify in game
+Pause,Пауза,Music and audio,Draft — verify in game
+Stop,Остановить,Music and audio,Draft — verify in game
+Artist,Исполнитель,Music and audio,Draft — verify in game
+Song Name,Название песни,Music and audio,Draft — verify in game
+No Song,Нет музыки,Music and audio,Draft — verify in game
+Select Song,Выбрать музыку,Music and audio,Draft — verify in game
+Default Song,Музыка по умолчанию,Music and audio,Draft — verify in game
+Master Volume,Общая громкость,Music and audio,Draft — verify in game
+Music Volume,Громкость музыки,Music and audio,Draft — verify in game
+SFX Volume,Громкость эффектов,Music and audio,Draft — verify in game
+Menu Music,Музыка меню,Music and audio,Draft — verify in game
+Level Music,Музыка уровня,Music and audio,Draft — verify in game
+Mute,Без звука,Music and audio,Draft — verify in game
+Unmute,Включить звук,Music and audio,Draft — verify in game
+Sound Quality,Качество звука,Music and audio,Draft — verify in game
+Music Sync,Синхронизация музыки,Music and audio,Draft — verify in game
+Start Music,Начать музыку,Music and audio,Draft — verify in game
+Fade In,Плавное появление,Music and audio,Draft — verify in game
+Fade Out,Плавное затухание,Music and audio,Draft — verify in game
+Audio Settings,Настройки звука,Music and audio,Draft — verify in game
+Daily Chest,Ежедневный сундук,Quests and rewards,Draft — verify in game
+Weekly Chest,Еженедельный сундук,Quests and rewards,Draft — verify in game
+Daily Level,Ежедневный уровень,Quests and rewards,Draft — verify in game
+Weekly Demon,Еженедельный демон,Quests and rewards,Draft — verify in game
+Collect,Собрать,Quests and rewards,Draft — verify in game
+Complete Quest,Выполнить квест,Quests and rewards,Draft — verify in game
+Quest Reward,Награда за квест,Quests and rewards,Draft — verify in game
+Time Left,Осталось времени,Quests and rewards,Draft — verify in game
+New Quest,Новый квест,Quests and rewards,Draft — verify in game
+Claim Reward,Забрать награду,Quests and rewards,Draft — verify in game
+Challenge,Испытание,Quests and rewards,Draft — verify in game
+Gauntlet,Испытание,Quests and rewards,Draft — verify in game
+Key,Ключ,Quests and rewards,Draft — verify in game
+Open Chest,Открыть сундук,Quests and rewards,Draft — verify in game
+Quest Completed,Квест выполнен,Quests and rewards,Draft — verify in game
+All Quests Completed,Все квесты выполнены,Quests and rewards,Draft — verify in game
+Small Chest,Маленький сундук,Quests and rewards,Draft — verify in game
+Large Chest,Большой сундук,Quests and rewards,Draft — verify in game
+Reward,Награда,Quests and rewards,Draft — verify in game
+Daily Reward,Ежедневная награда,Quests and rewards,Draft — verify in game
+Bonus,Бонус,Quests and rewards,Draft — verify in game
+Treasure,Сокровище,Quests and rewards,Draft — verify in game
+Shard,Осколок,Quests and rewards,Draft — verify in game
+Fire Shard,Огненный осколок,Quests and rewards,Draft — verify in game
+Ice Shard,Ледяной осколок,Quests and rewards,Draft — verify in game
+Poison Shard,Ядовитый осколок,Quests and rewards,Draft — verify in game
+Shadow Shard,Теневой осколок,Quests and rewards,Draft — verify in game
+Lava Shard,Лавовый осколок,Quests and rewards,Draft — verify in game
+Orb,Орб,Quests and rewards,Draft — verify in game
+Demon Key,Ключ демона,Quests and rewards,Draft — verify in game
+Mana Orbs,Орбы маны,Quests and rewards,Draft — verify in game
+Demon Keys,Ключи демона,Quests and rewards,Draft — verify in game
+Shards,Осколки,Quests and rewards,Draft — verify in game
+Treasure Chest,Сундук с сокровищами,Quests and rewards,Draft — verify in game
+Shopkeeper,Продавец,Quests and rewards,Draft — verify in game
+Purchase,Покупка,Quests and rewards,Draft — verify in game
+Insufficient Funds,Недостаточно средств,Quests and rewards,Draft — verify in game
+Exchange,Обмен,Quests and rewards,Draft — verify in game
+Collect All,Собрать всё,Quests and rewards,Draft — verify in game
+Free Reward,Бесплатная награда,Quests and rewards,Draft — verify in game
+Daily Chest Opened,Ежедневный сундук открыт,Quests and rewards,Draft — verify in game
+Weekly Chest Opened,Еженедельный сундук открыт,Quests and rewards,Draft — verify in game
+Daily Reward Claimed,Ежедневная награда получена,Quests and rewards,Draft — verify in game
+New Reward,Новая награда,Quests and rewards,Draft — verify in game
+Bonus Reward,Дополнительная награда,Quests and rewards,Draft — verify in game
+Login Reward,Награда за вход,Quests and rewards,Draft — verify in game
+Consecutive Days,Дней подряд,Quests and rewards,Draft — verify in game
+Come Back Tomorrow,Возвращайтесь завтра,Quests and rewards,Draft — verify in game
+Keep Playing!,Продолжайте играть!,Quests and rewards,Draft — verify in game
+Great Job!,Отличная работа!,Quests and rewards,Draft — verify in game
+Icons,Иконки,Shop and icons,Draft — verify in game
+Trails,Следы,Shop and icons,Draft — verify in game
+Death Effects,Эффекты смерти,Shop and icons,Draft — verify in game
+Unlock,Разблокировать,Shop and icons,Draft — verify in game
+Buy,Купить,Shop and icons,Draft — verify in game
+Price,Цена,Shop and icons,Draft — verify in game
+Free,Бесплатно,Shop and icons,Draft — verify in game
+Locked,Заблокировано,Shop and icons,Draft — verify in game
+Owned,Куплено,Shop and icons,Draft — verify in game
+Not Enough Diamonds,Недостаточно алмазов,Shop and icons,Draft — verify in game
+Icon Kit,Набор иконок,Shop and icons,Draft — verify in game
+Primary Color,Основной цвет,Shop and icons,Draft — verify in game
+Secondary Color,Дополнительный цвет,Shop and icons,Draft — verify in game
+Glow,Свечение,Shop and icons,Draft — verify in game
+Trail,След,Shop and icons,Draft — verify in game
+Death Effect,Эффект смерти,Shop and icons,Draft — verify in game
+Unlock Icon,Открыть иконку,Shop and icons,Draft — verify in game
+Profile,Профиль,Profile and social,Draft — verify in game
+Username,Имя пользователя,Profile and social,Draft — verify in game
+Player ID,ID игрока,Profile and social,Draft — verify in game
+Stars,Звёзды,Profile and social,Draft — verify in game
+Moons,Луны,Profile and social,Draft — verify in game
+Diamonds,Алмазы,Profile and social,Draft — verify in game
+Coins,Монеты,Profile and social,Draft — verify in game
+User Coins,Пользовательские монеты,Profile and social,Draft — verify in game
+Demons,Демоны,Profile and social,Draft — verify in game
+Creator Points,Очки создателя,Profile and social,Draft — verify in game
+Friends,Друзья,Profile and social,Draft — verify in game
+Messages,Сообщения,Profile and social,Draft — verify in game
+Leaderboard,Таблица лидеров,Profile and social,Draft — verify in game
+Global,Мировой,Profile and social,Draft — verify in game
+Top Players,Лучшие игроки,Profile and social,Draft — verify in game
+Top Creators,Лучшие создатели,Profile and social,Draft — verify in game
+Rank,Место,Profile and social,Draft — verify in game
+Ranking,Рейтинг,Profile and social,Draft — verify in game
+Country,Страна,Profile and social,Draft — verify in game
+Total Stars,Всего звёзд,Profile and social,Draft — verify in game
+Total Demons,Всего демонов,Profile and social,Draft — verify in game
+Monthly,За месяц,Profile and social,Draft — verify in game
+All Time,За всё время,Profile and social,Draft — verify in game
+Levels Completed,Пройденные уровни,Profile and social,Draft — verify in game
+Demons Completed,Пройденные демоны,Profile and social,Draft — verify in game
+Stars Collected,Собранные звёзды,Profile and social,Draft — verify in game
+Moons Collected,Собранные луны,Profile and social,Draft — verify in game
+Diamonds Collected,Собранные алмазы,Profile and social,Draft — verify in game
+Coins Collected,Собранные монеты,Profile and social,Draft — verify in game
+Jumps Total,Всего прыжков,Profile and social,Draft — verify in game
+Attempts Total,Всего попыток,Profile and social,Draft — verify in game
+Secret Coins,Секретные монеты,Profile and social,Draft — verify in game
+Creator Levels,Уровни создателя,Profile and social,Draft — verify in game
+Progress Saved,Прогресс сохранён,Profile and social,Draft — verify in game
+Personal Record,Личный рекорд,Profile and social,Draft — verify in game
+Global Rank,Мировой рейтинг,Profile and social,Draft — verify in game
+Add Friend,Добавить в друзья,Profile and social,Draft — verify in game
+Remove Friend,Удалить из друзей,Profile and social,Draft — verify in game
+Send Message,Отправить сообщение,Profile and social,Draft — verify in game
+Unblock,Разблокировать,Profile and social,Draft — verify in game
+Friend Request,Запрос в друзья,Profile and social,Draft — verify in game
+Accept,Принять,Profile and social,Draft — verify in game
+Decline,Отклонить,Profile and social,Draft — verify in game
+Send,Отправить,Profile and social,Draft — verify in game
+Inbox,Входящие,Profile and social,Draft — verify in game
+Sent,Отправленные,Profile and social,Draft — verify in game
+No Messages,Нет сообщений,Profile and social,Draft — verify in game
+Comment,Комментарий,Profile and social,Draft — verify in game
+Write a Comment,Написать комментарий,Profile and social,Draft — verify in game
+Post,Опубликовать,Profile and social,Draft — verify in game
+Delete Comment,Удалить комментарий,Profile and social,Draft — verify in game
+Like,Нравится,Profile and social,Draft — verify in game
+Dislike,Не нравится,Profile and social,Draft — verify in game
+Reply,Ответить,Profile and social,Draft — verify in game
+Replies,Ответы,Profile and social,Draft — verify in game
+Recent Comments,Последние комментарии,Profile and social,Draft — verify in game
+Top Comments,Лучшие комментарии,Profile and social,Draft — verify in game
+No Comments,Нет комментариев,Profile and social,Draft — verify in game
+Comment Disabled,Комментарии отключены,Profile and social,Draft — verify in game
+Edit Comment,Изменить комментарий,Profile and social,Draft — verify in game
+Report Comment,Пожаловаться на комментарий,Profile and social,Draft — verify in game
+Complete,Завершить,Achievements and secrets,Draft — verify in game
+Claim,Забрать,Achievements and secrets,Draft — verify in game
+Unlocked,Разблокировано,Achievements and secrets,Draft — verify in game
+Secret,Секретный,Achievements and secrets,Draft — verify in game
+Hidden,Скрытый,Achievements and secrets,Draft — verify in game
+Collected,Собрано,Achievements and secrets,Draft — verify in game
+New Achievement!,Новое достижение!,Achievements and secrets,Draft — verify in game
+Secret Coin,Секретная монета,Achievements and secrets,Draft — verify in game
+User Coin,Пользовательская монета,Achievements and secrets,Draft — verify in game
+Silver Coin,Серебряная монета,Achievements and secrets,Draft — verify in game
+Gold Coin,Золотая монета,Achievements and secrets,Draft — verify in game
+Secret Chest,Секретный сундук,Achievements and secrets,Draft — verify in game
+Demon Chest,Сундук демона,Achievements and secrets,Draft — verify in game
+Unlockable,Доступно для разблокировки,Achievements and secrets,Draft — verify in game
+Secret Reward,Секретная награда,Achievements and secrets,Draft — verify in game
+Hidden Achievement,Скрытое достижение,Achievements and secrets,Draft — verify in game
+Collectible,Коллекционный предмет,Achievements and secrets,Draft — verify in game
+All Coins Collected,Все монеты собраны,Achievements and secrets,Draft — verify in game
+All Achievements,Все достижения,Achievements and secrets,Draft — verify in game
+The Vault,Хранилище,Achievements and secrets,Draft — verify in game
+The Vault of Secrets,Хранилище секретов,Achievements and secrets,Draft — verify in game
+Chamber of Time,Палата времени,Achievements and secrets,Draft — verify in game
+Secret Code,Секретный код,Achievements and secrets,Draft — verify in game
+Enter Code,Ввести код,Achievements and secrets,Draft — verify in game
+Unlock Secret,Открыть секрет,Achievements and secrets,Draft — verify in game
+Secret Shop,Секретный магазин,Achievements and secrets,Draft — verify in game
+Demon Guardian,Хранитель демонов,Achievements and secrets,Draft — verify in game
+Master Emblem,Эмблема мастера,Achievements and secrets,Draft — verify in game
+Save Level,Сохранить уровень,Publishing and folders,Draft — verify in game
+Save and Play,Сохранить и играть,Publishing and folders,Draft — verify in game
+Upload Level,Опубликовать уровень,Publishing and folders,Draft — verify in game
+Update Level,Обновить уровень,Publishing and folders,Draft — verify in game
+Level Saved,Уровень сохранён,Publishing and folders,Draft — verify in game
+Upload Complete,Публикация завершена,Publishing and folders,Draft — verify in game
+Upload Failed,Ошибка публикации,Publishing and folders,Draft — verify in game
+Download Level,Скачать уровень,Publishing and folders,Draft — verify in game
+Delete Level,Удалить уровень,Publishing and folders,Draft — verify in game
+Duplicate,Создать копию,Publishing and folders,Draft — verify in game
+Rename,Переименовать,Publishing and folders,Draft — verify in game
+Share,Поделиться,Publishing and folders,Draft — verify in game
+Copy Level ID,Копировать ID уровня,Publishing and folders,Draft — verify in game
+Level ID,ID уровня,Publishing and folders,Draft — verify in game
+Level Uploaded,Уровень опубликован,Publishing and folders,Draft — verify in game
+Level Updated,Уровень обновлён,Publishing and folders,Draft — verify in game
+Rating Submitted,Оценка отправлена,Publishing and folders,Draft — verify in game
+Level Rated,Уровень оценён,Publishing and folders,Draft — verify in game
+Awaiting Moderation,Ожидает проверки модератором,Publishing and folders,Draft — verify in game
+Level Removed,Уровень удалён,Publishing and folders,Draft — verify in game
+Folder,Папка,Publishing and folders,Draft — verify in game
+New Folder,Новая папка,Publishing and folders,Draft — verify in game
+Sort By,Сортировать по,Publishing and folders,Draft — verify in game
+Name,Название,Publishing and folders,Draft — verify in game
+Date Created,Дата создания,Publishing and folders,Draft — verify in game
+Date Modified,Дата изменения,Publishing and folders,Draft — verify in game
+Alphabetical,По алфавиту,Publishing and folders,Draft — verify in game
+Ascending,По возрастанию,Publishing and folders,Draft — verify in game
+Descending,По убыванию,Publishing and folders,Draft — verify in game
+Empty Folder,Пустая папка,Publishing and folders,Draft — verify in game
+No Levels Found,Уровни не найдены,Publishing and folders,Draft — verify in game
+My Creations,Мои творения,Publishing and folders,Draft — verify in game
+Published Levels,Опубликованные уровни,Publishing and folders,Draft — verify in game
+Unpublished Levels,Неопубликованные уровни,Publishing and folders,Draft — verify in game
+Level Description,Описание уровня,Publishing and folders,Draft — verify in game
+Level Password,Пароль уровня,Publishing and folders,Draft — verify in game
+Copy Level,Копировать уровень,Publishing and folders,Draft — verify in game
+Move to Folder,Переместить в папку,Publishing and folders,Draft — verify in game
+Create Folder,Создать папку,Publishing and folders,Draft — verify in game
+Delete Folder,Удалить папку,Publishing and folders,Draft — verify in game
+Rename Folder,Переименовать папку,Publishing and folders,Draft — verify in game
+Create New Level,Создать новый уровень,Publishing and folders,Draft — verify in game
+Level Editor,Редактор уровней,Publishing and folders,Draft — verify in game
+Login,Войти,Account and network,Draft — verify in game
+Logout,Выйти из аккаунта,Account and network,Draft — verify in game
+Register,Зарегистрироваться,Account and network,Draft — verify in game
+Forgot Password?,Забыли пароль?,Account and network,Draft — verify in game
+Connection Failed,Ошибка соединения,Account and network,Draft — verify in game
+No Internet Connection,Нет подключения к интернету,Account and network,Draft — verify in game
+Server Error,Ошибка сервера,Account and network,Draft — verify in game
+Try Again,Попробовать снова,Account and network,Draft — verify in game
+Refresh,Обновить,Account and network,Draft — verify in game
+Loading Data,Загрузка данных,Account and network,Draft — verify in game
+Invalid Password,Неверный пароль,Account and network,Draft — verify in game
+Invalid Username,Неверное имя пользователя,Account and network,Draft — verify in game
+Successfully Logged In,Вход выполнен успешно,Account and network,Draft — verify in game
+Successfully Logged Out,Выход выполнен успешно,Account and network,Draft — verify in game
+Account Security,Безопасность аккаунта,Account and network,Draft — verify in game
+Change Email,Изменить электронную почту,Account and network,Draft — verify in game
+Verify Email,Подтвердить электронную почту,Account and network,Draft — verify in game
+Email Verified,Почта подтверждена,Account and network,Draft — verify in game
+Two-Factor Authentication,Двухфакторная аутентификация,Account and network,Draft — verify in game
+Delete Account,Удалить аккаунт,Account and network,Draft — verify in game
+Log In,Авторизоваться,Account and network,Draft — verify in game
+Log Out,Выйти,Account and network,Draft — verify in game
+Remember Me,Запомнить меня,Account and network,Draft — verify in game
+Current Password,Текущий пароль,Account and network,Draft — verify in game
+New Password,Новый пароль,Account and network,Draft — verify in game
+Confirm Password,Подтвердить пароль,Account and network,Draft — verify in game
+Password Changed,Пароль изменён,Account and network,Draft — verify in game
+Account Created,Аккаунт создан,Account and network,Draft — verify in game
+Account Not Found,Аккаунт не найден,Account and network,Draft — verify in game
+Username Already Taken,Имя пользователя уже занято,Account and network,Draft — verify in game
+Email Already Used,Электронная почта уже используется,Account and network,Draft — verify in game
+Registration Complete,Регистрация завершена,Account and network,Draft — verify in game
+Login Failed,Не удалось войти,Account and network,Draft — verify in game
+Password Incorrect,Неверный пароль,Account and network,Draft — verify in game
+Password Too Short,Слишком короткий пароль,Account and network,Draft — verify in game
+Passwords Do Not Match,Пароли не совпадают,Account and network,Draft — verify in game
+Changes Saved,Изменения сохранены,Account and network,Draft — verify in game
+Profile Updated,Профиль обновлён,Account and network,Draft — verify in game
+Account Banned,Аккаунт заблокирован,Account and network,Draft — verify in game
+Account Suspended,Аккаунт приостановлен,Account and network,Draft — verify in game
+Connecting...,Подключение...,Account and network,Draft — verify in game
+Disconnected,Соединение потеряно,Account and network,Draft — verify in game
+File Not Found,Файл не найден,Account and network,Draft — verify in game
+Connection Lost,Соединение потеряно,Account and network,Draft — verify in game
+Session Expired,Сеанс истёк,Account and network,Draft — verify in game
+Maintenance,Техническое обслуживание,Account and network,Draft — verify in game
+Server Unavailable,Сервер недоступен,Account and network,Draft — verify in game
+Are you sure?,Вы уверены?,"UI, errors and game flow",Draft — verify in game
+Cancel,Отмена,"UI, errors and game flow",Draft — verify in game
+Confirm,Подтвердить,"UI, errors and game flow",Draft — verify in game
+Yes,Да,"UI, errors and game flow",Draft — verify in game
+No,Нет,"UI, errors and game flow",Draft — verify in game
+OK,ОК,"UI, errors and game flow",Draft — verify in game
+Loading...,Загрузка...,"UI, errors and game flow",Draft — verify in game
+Error,Ошибка,"UI, errors and game flow",Draft — verify in game
+Warning,Предупреждение,"UI, errors and game flow",Draft — verify in game
+Success,Успешно,"UI, errors and game flow",Draft — verify in game
+Back,Назад,"UI, errors and game flow",Draft — verify in game
+Close,Закрыть,"UI, errors and game flow",Draft — verify in game
+Invalid Level,Недействительный уровень,"UI, errors and game flow",Draft — verify in game
+Level Not Found,Уровень не найден,"UI, errors and game flow",Draft — verify in game
+Download Error,Ошибка скачивания,"UI, errors and game flow",Draft — verify in game
+Upload Error,Ошибка загрузки,"UI, errors and game flow",Draft — verify in game
+Not Enough Space,Недостаточно места,"UI, errors and game flow",Draft — verify in game
+Invalid Code,Неверный код,"UI, errors and game flow",Draft — verify in game
+Access Denied,Доступ запрещён,"UI, errors and game flow",Draft — verify in game
+Action Failed,Не удалось выполнить действие,"UI, errors and game flow",Draft — verify in game
+Operation Complete,Операция завершена,"UI, errors and game flow",Draft — verify in game
+Please Try Again,"Пожалуйста, попробуйте снова","UI, errors and game flow",Draft — verify in game
+Unknown Error,Неизвестная ошибка,"UI, errors and game flow",Draft — verify in game
+Something Went Wrong,Что-то пошло не так,"UI, errors and game flow",Draft — verify in game
+Notification,Уведомление,"UI, errors and game flow",Draft — verify in game
+New Message,Новое сообщение,"UI, errors and game flow",Draft — verify in game
+New Friend Request,Новый запрос в друзья,"UI, errors and game flow",Draft — verify in game
+New Comment,Новый комментарий,"UI, errors and game flow",Draft — verify in game
+Update Available,Доступно обновление,"UI, errors and game flow",Draft — verify in game
+Downloading...,Скачивание...,"UI, errors and game flow",Draft — verify in game
+Download Complete,Скачивание завершено,"UI, errors and game flow",Draft — verify in game
+Download Failed,Ошибка скачивания,"UI, errors and game flow",Draft — verify in game
+Uploading...,Загрузка...,"UI, errors and game flow",Draft — verify in game
+Please Wait,"Пожалуйста, подождите","UI, errors and game flow",Draft — verify in game
+Processing...,Обработка...,"UI, errors and game flow",Draft — verify in game
+Welcome!,Добро пожаловать!,"UI, errors and game flow",Draft — verify in game
+Loading Game...,Загрузка игры...,"UI, errors and game flow",Draft — verify in game
+Saving...,Сохранение...,"UI, errors and game flow",Draft — verify in game
+Game Saved,Игра сохранена,"UI, errors and game flow",Draft — verify in game
+Save Failed,Ошибка сохранения,"UI, errors and game flow",Draft — verify in game
+Exit Game,Выйти из игры,"UI, errors and game flow",Draft — verify in game
+Are you sure you want to quit?,"Вы уверены, что хотите выйти?","UI, errors and game flow",Draft — verify in game
+Return to Menu,Вернуться в меню,"UI, errors and game flow",Draft — verify in game
+Restart Game,Перезапустить игру,"UI, errors and game flow",Draft — verify in game
+Game Over,Игра окончена,"UI, errors and game flow",Draft — verify in game
+See You Again!,До новых встреч!,"UI, errors and game flow",Draft — verify in game
+Thanks for Playing!,Спасибо за игру!,"UI, errors and game flow",Draft — verify in game
+Thank You!,Спасибо!,"UI, errors and game flow",Draft — verify in game
+Congratulations!,Поздравляем!,"UI, errors and game flow",Draft — verify in game
+Welcome Back!,С возвращением!,"UI, errors and game flow",Draft — verify in game
+Have Fun!,Приятной игры!,"UI, errors and game flow",Draft — verify in game
+New,Новое,"UI, errors and game flow",Draft — verify in game
+Updated,Обновлено,"UI, errors and game flow",Draft — verify in game
+Popular,Популярное,"UI, errors and game flow",Draft — verify in game
+Recommended,Рекомендуемое,"UI, errors and game flow",Draft — verify in game
+Background,Фон,Level settings and object properties,Draft — verify in game
+Ground,Земля,Level settings and object properties,Draft — verify in game
+Ground Line,Линия земли,Level settings and object properties,Draft — verify in game
+Normal Speed,Обычная скорость,Level settings and object properties,Draft — verify in game
+Half Speed,Половина скорости,Level settings and object properties,Draft — verify in game
+Double Speed,Двойная скорость,Level settings and object properties,Draft — verify in game
+Triple Speed,Тройная скорость,Level settings and object properties,Draft — verify in game
+Quadruple Speed,Четверная скорость,Level settings and object properties,Draft — verify in game
+Start Offset,Смещение начала,Level settings and object properties,Draft — verify in game
+Song Offset,Смещение музыки,Level settings and object properties,Draft — verify in game
+Two Player,Режим для двух игроков,Level settings and object properties,Draft — verify in game
+Hide Player,Скрыть персонажа,Level settings and object properties,Draft — verify in game
+Disable Objects,Отключить объекты,Level settings and object properties,Draft — verify in game
+Opacity,Непрозрачность,Level settings and object properties,Draft — verify in game
+Group ID,ID группы,Level settings and object properties,Draft — verify in game
+Z Layer,Слой Z,Level settings and object properties,Draft — verify in game
+X Position,Позиция X,Level settings and object properties,Draft — verify in game
+Y Position,Позиция Y,Level settings and object properties,Draft — verify in game
+X Scale,Масштаб X,Level settings and object properties,Draft — verify in game
+Y Scale,Масштаб Y,Level settings and object properties,Draft — verify in game
+Flip X,Отразить по X,Level settings and object properties,Draft — verify in game
+Flip Y,Отразить по Y,Level settings and object properties,Draft — verify in game
+Lock to Player,Привязать к игроку,Level settings and object properties,Draft — verify in game
+Follow Player,Следовать за игроком,Level settings and object properties,Draft — verify in game
+Edit Properties,Изменить свойства,Level settings and object properties,Draft — verify in game
+Start,Начать,Level settings and object properties,Draft — verify in game
+End,Конец,Level settings and object properties,Draft — verify in game
+End Position,Конечная позиция,Level settings and object properties,Draft — verify in game
+Best Time,Лучшее время,Level settings and object properties,Draft — verify in game
+Completion Time,Время прохождения,Level settings and object properties,Draft — verify in game
+Total Progress,Общий прогресс,Level settings and object properties,Draft — verify in game
+Best Progress,Лучший прогресс,Level settings and object properties,Draft — verify in game
+Deaths,Смерти,Level settings and object properties,Draft — verify in game
+Checkpoints,Контрольные точки,Level settings and object properties,Draft — verify in game
+Attempts Left,Осталось попыток,Level settings and object properties,Draft — verify in game
+No Attempts Left,Попытки закончились,Level settings and object properties,Draft — verify in game
+Cube Portal,Портал куба,Portals and extra modes,Draft — verify in game
+Ship Portal,Портал корабля,Portals and extra modes,Draft — verify in game
+Ball Portal,Портал шара,Portals and extra modes,Draft — verify in game
+UFO Portal,Портал НЛО,Portals and extra modes,Draft — verify in game
+Wave Portal,Портал волны,Portals and extra modes,Draft — verify in game
+Robot Portal,Портал робота,Portals and extra modes,Draft — verify in game
+Spider Portal,Портал паука,Portals and extra modes,Draft — verify in game
+Swing Portal,Портал свингкоптера,Portals and extra modes,Draft — verify in game
+Mini Portal,Мини-портал,Portals and extra modes,Draft — verify in game
+Dual Portal,Дуальный портал,Portals and extra modes,Draft — verify in game
+Gravity Portal,Портал гравитации,Portals and extra modes,Draft — verify in game
+Mirror Portal,Зеркальный портал,Portals and extra modes,Draft — verify in game
+Speed Portal,Портал скорости,Portals and extra modes,Draft — verify in game
+Auto Play,Автоматическая игра,Portals and extra modes,Draft — verify in game
+Start Without Music,Начать без музыки,Portals and extra modes,Draft — verify in game
+Disable Effects,Отключить эффекты,Portals and extra modes,Draft — verify in game
+Enable Effects,Включить эффекты,Portals and extra modes,Draft — verify in game
+No Clip,Проходить сквозь объекты,Portals and extra modes,Draft — verify in game
+Disable Death Effect,Отключить эффект смерти,Portals and extra modes,Draft — verify in game
+Free Fly,Свободный полёт,Portals and extra modes,Draft — verify in game
+Editor Preview,Предпросмотр редактора,Portals and extra modes,Draft — verify in game
+Low Detail,Низкая детализация,Portals and extra modes,Draft — verify in game
+Fast Mode,Быстрый режим,Portals and extra modes,Draft — verify in game
+Slow Mode,Медленный режим,Portals and extra modes,Draft — verify in game
